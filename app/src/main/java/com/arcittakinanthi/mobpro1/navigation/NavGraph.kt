@@ -25,9 +25,13 @@ fun NavGraph(navController: NavHostController, viewModel: TransaksiViewModel) {
             HomeScreen(
                 listTransaksi = listTransaksi,
                 onAddClick = { navController.navigate(Screen.Tambah.route) },
+                onEditClick = { id ->
+                    navController.navigate("edit/$id")
+                },
                 viewModel = viewModel
             )
         }
+
         composable(Screen.Tambah.route) {
             AddScreen(
                 onBackClick = { navController.popBackStack() },
@@ -40,11 +44,17 @@ fun NavGraph(navController: NavHostController, viewModel: TransaksiViewModel) {
                 }
             )
         }
+
         composable(
             route = "edit/{transaksiId}",
-            arguments = listOf(navArgument("transaksiId") { type = NavType.IntType })
+            arguments = listOf(
+                navArgument("transaksiId") {
+                    type = NavType.IntType
+                }
+            )
         ) { backStackEntry ->
             val id = backStackEntry.arguments?.getInt("transaksiId") ?: 0
+
             EditScreen(
                 transaksiId = id,
                 onBackClick = { navController.popBackStack() },
