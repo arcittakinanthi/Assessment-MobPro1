@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">My Money Manager</string>
+    <string name="app_description">A simple application for recording income and expenses to make your finances more organized.</string>
     <string name="input_data">Add Transaction</string>
     <string name="label_nama">Expense Name</string>
     <string name="label_nominal">Amount (Rp)</string>
@@ -17,7 +18,11 @@
     <string name="ya">Yes</string>
     <string name="batal">Cancel</string>
     <string name="msg_success">Data saved successfully!</string>
+    <string name="lainnya">Other Options</string>
     <string name="msg_updated">Data updated successfully!</string>
     <string name="msg_deleted">Data deleted!</string>
     <string name="msg_empty">Please fill all fields!</string>
+    <string name="list">List View</string>
+    <string name="grid">Grid View</string>
+    <string name="hapus">Delete Transaction</string>
 </resources>
